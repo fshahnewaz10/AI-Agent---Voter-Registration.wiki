@@ -21,8 +21,18 @@ AI-Agent---Voter-Registration
 An intelligent extraction agent powered by Microsoft Foundry that reads unstructured voter registration JSON data, extracts exactly five fields, and stores them in Azure Blob Storage via an Azure Function.
 ![1111](https://github.com/user-attachments/assets/396f6aa3-3a04-4caa-ac4c-95a00ab3a421)
 
+* Microsoft Foundry AI Agent → extracts 6 fields from unstructured voter registration JSON: (First Name, Last Name, Date of Birth, Address, Status, Registration ID)
+* Azure Function App (HTTP trigger) → validates schema & normalizes fields
+* Azure Blob Storage → writes validated JSON records (supports arrays/objects)
+_* Optional: batch summary back to the user via the agent; monitoring via Azure Monitor/App Insights._
 
 ![eeeee](https://github.com/user-attachments/assets/6a7166c7-c338-4a03-97d5-496f72601324)
+
+Well-Architected Framework (WAF) Design Recommendation: Scalability, Security, Performance Efficiency
+* Managed Identity between Function App ⇄ Key Vault
+* Prompt/Model Catalog under Azure AI Foundry
+* APIM or Event Grid in front of the Function App
+* Private endpoints for Azure Key Vault/Storage Account
 
 
 
