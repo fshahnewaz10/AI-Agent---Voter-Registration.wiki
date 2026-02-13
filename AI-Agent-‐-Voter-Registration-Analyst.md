@@ -1,4 +1,4 @@
-Welcome to the AI-Agent---Voter-Registration wiki!
+
 <img width="700" height="500" alt="Designer" src="https://github.com/user-attachments/assets/23e4575a-bb53-4d0c-a985-0a3aab49e015" />
 
 Project Overview
